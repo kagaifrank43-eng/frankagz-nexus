@@ -1,0 +1,292 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b3a">
+<title>FRANKAGZ Nexus | Nursing Learning Hub</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fc;
+  color: #17243a;
+  line-height: 1.6;
+}
+
+header {
+  background: #071b3a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #39bdf8;
+}
+
+header p {
+  color: #c9d8ee;
+  font-size: 13px;
+}
+
+nav {
+  background: #102b50;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 13px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #071b3a, #1261a0);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #d9eaff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 13px 25px;
+  background: #21b8ed;
+  color: #071b3a;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 7px;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  color: #0a2d59;
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  border-bottom: 3px solid #168bd0;
+}
+
+.card h3 {
+  color: #0a3970;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #536174;
+}
+
+.pricing {
+  background: #e4f2ff;
+  text-align: center;
+  border-radius: 15px;
+  padding: 35px 15px;
+}
+
+.price {
+  font-size: 42px;
+  color: #075ca5;
+  font-weight: bold;
+}
+
+.pricing p {
+  margin: 8px 0;
+}
+
+.payment {
+  margin-top: 18px;
+  padding: 12px 22px;
+  background: #087d54;
+  color: white;
+  display: inline-block;
+  border-radius: 7px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  background: #071b3a;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FRANKAGZ <span>NEXUS</span></div>
+  <p>Your Nursing Journey. Your Excellence.</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#levels">Students</a>
+  <a href="#departments">Departments</a>
+  <a href="#features">Features</a>
+  <a href="#subscription">Subscription</a>
+</nav>
+
+<div class="hero" id="home">
+  <h1>Welcome to FRANKAGZ Nexus</h1>
+  <p>
+    Your ultimate nursing learning, revision and examination
+    platform. Learn, revise, practice and excel in your nursing journey.
+  </p>
+  <a href="#levels" class="btn">Start Learning</a>
+</div>
+
+<section id="levels">
+  <h2 class="section-title">Choose Your Study Level</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Diploma in Nursing</h3>
+      <p>Access nursing revision materials, notes,
+      practice questions and examinations designed
+      for Diploma students.</p>
+    </div>
+
+    <div class="card">
+      <h3>BSc Nursing</h3>
+      <p>Explore advanced nursing concepts, clinical
+      knowledge, examination preparation and
+      professional learning resources.</p>
+    </div>
+  </div>
+</section>
+
+<section id="departments">
+  <h2 class="section-title">Nursing Departments</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Midwifery</h3>
+      <p>Maternal health, obstetrics and newborn care.</p>
+    </div>
+
+    <div class="card">
+      <h3>Paediatric Nursing</h3>
+      <p>Child health, growth, development and diseases.</p>
+    </div>
+
+    <div class="card">
+      <h3>Anatomy & Physiology</h3>
+      <p>Understand the human body and its functions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Pathophysiology</h3>
+      <p>Understand disease processes and mechanisms.</p>
+    </div>
+
+    <div class="card">
+      <h3>Medical-Surgical Nursing</h3>
+      <p>Clinical assessment, patient management and nursing care.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Explore Nexus Features</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>📚 Study Notes</h3>
+      <p>Access organized nursing learning materials.</p>
+    </div>
+
+    <div class="card">
+      <h3>📝 Examination Centre</h3>
+      <p>Prepare using nursing examination practice questions.</p>
+    </div>
+
+    <div class="card">
+      <h3>🤖 Nexus AI Tutor</h3>
+      <p>Discover a smarter way to understand nursing concepts.</p>
+    </div>
+
+    <div class="card">
+      <h3>👥 Study Communities</h3>
+      <p>Connect with fellow nursing students and learn together.</p>
+    </div>
+  </div>
+</section>
+
+<section id="subscription">
+  <div class="pricing">
+    <h2>Affordable Student Access</h2>
+    <div class="price">KSh 10</div>
+    <h3>Per Day</h3>
+    <p>Designed for Diploma and BSc Nursing students.</p>
+    <p><strong>Payment Method: M-Pesa</strong></p>
+    <p>Secure registration and payment integration coming soon.</p>
+    <span class="payment">M-Pesa Coming Soon</span>
+  </div>
+</section>
+
+<footer>
+  <p><strong>FRANKAGZ NEXUS</strong></p>
+  <p>Learn. Revise. Practice. Excel.</p>
+  <p>Your Nursing Journey. Your Excellence.</p>
+  <p>© 2026 FRANKAGZ Nexus. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
